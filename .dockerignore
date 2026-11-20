@@ -7,9 +7,12 @@
 .github/
 .vscode/
 
-# Secrets and local settings (.env.example is not a secret, but the build does not read it)
+# Secrets and local settings, at any depth (.env.example is not a secret, but the build
+# does not read it)
 .env
 .env.*
+**/.env
+**/.env.*
 
 # Installed and built output: the build makes its own
 node_modules/
